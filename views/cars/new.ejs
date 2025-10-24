@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap" rel="stylesheet">
+  <title>Create a Car</title>
+</head>
+
+<body>
+  <a class="cars-index" href="/">Home Page</a>
+  <a class="cars-index" href="/cars">Back to Home</a>
+  <a class="cars-index" href="/cars/new">Add New Car</a>
+  <h1>Create a New Car!</h1>
+  <form action="/cars" method="POST">
+    <label for="name">Name:</label>
+    <input type="text" name="name" id="name" />
+    <div class="checkbox">
+      <label for="forSale">For sale?</label>
+      <input type="checkbox" name="forSale" id="forSale" />
+    </div>
+    <button class= "add-car" type="submit">Add Car</button>
+  </form>
+</body>
+
+</html>

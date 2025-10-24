@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap" rel="stylesheet">
+  <title>Edit a Car</title>
+</head>
+
+<body>
+  <h1>Edit <%= car.name %>
+  </h1>
+  <form action="/car/<%=car._id%>?_method=PUT" method="POST">
+    <label for="name">Name: </label>
+    <input type="text" name="name" id="name" />
+    <div class="checkbox">
+      <label for="forSale">For Sale? </label>
+      <input type="checkbox" name="forSale" <% if (car.forSale) { %>checked<% } %> >
+    </div>
+    <button class="update" type="submit">Update Car</button>
+  </form>
+  <a class="edit-button" href="/cars">
+    <div class="back-button">Back to Browse</div>
+  </a>
+</body>
+
+</html>

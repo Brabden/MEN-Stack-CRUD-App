@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap" rel="stylesheet">
+  <title>
+    <%= car.name %>
+  </title>
+</head>
+
+<body>
+  <h1>
+    <%= car.name %>
+  </h1>
+  <% if (car.forSale) { %>
+    <p>This car is for sale!</p>
+    <% } else { %>
+      <p>This car is not for sale!</p>
+      <% } %>
+        <!-- Delete Button -->
+        <form action="/cars/<%=car._id%>?_method=DELETE" method="POST">
+          <button class="delete" type="submit">Delete <%= car.name %></button>
+        </form>
+        <br>
+        <a class="edit-button"href="/cars/<%= car._id %>/edit">Edit <%= car.name %></a>
+        <a class="cars-index" href="/cars">
+          <div class="back-button">Back to Browse</div>
+</body>
+
+</html>
